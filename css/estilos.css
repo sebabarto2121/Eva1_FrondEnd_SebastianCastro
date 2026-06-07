@@ -35,7 +35,7 @@ nav ul  {
     padding-top: 10px;
     padding-bottom: 15px;
     display: flex;
-    justify-content: flex-end;
+    justify-content: right;
     list-style: none; 
     padding-right: 50px; 
 }
@@ -68,7 +68,6 @@ main article {
     display:flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
     padding: 20px;
 }
 
@@ -111,21 +110,26 @@ div input{
 
 
 .controles{
-    width:350px;
+    width:240px;
     height: 35px;
     font-size: 15px;
     border-radius: 15px;
     text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
 }
 
 .boton{
-    font-size: 15px;
+    font-size: 10px;
     font-weight: bold;
     background-color: #F4D51B;
     color:#070707;
-    width: 150px;
+    width: 100px;
     height: 50px;
     margin-top: 10px;
+    margin-left: 10px;
     border-radius: 15%;
     
 }
@@ -140,7 +144,6 @@ div input{
     height: 560px;
     display: block;
     background-color: #0C0C0A;
-    ; 
 }
 
 .estudiante{
@@ -150,34 +153,30 @@ div input{
 }
 
 
-
-.empleados{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-    margin-bottom: 20px;
-}
-
 .mi_imagen_empleados{
-   width: 300px;
-   height: auto;
+   width: 100%;
+   max-width: 300px;
+   height:auto;
    border: 2px solid #0C0C0A;
    display: block;
+   margin-left: auto;
+   margin-right: auto;
+   margin-bottom: 20px;
 }
 
 .mi_imagen_Producto{
-    width:300px;
-    margin:40px ;
-    border: 2px solid black
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    border: 2px solid black;
+    display: block;
+    margin: 15px auto;
 }
 
 .catalogo{
     text-align: center;
-    display:flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
+    display:block;
+
     padding: 40px 20px;
     max-width: 800px;
     margin: 0 auto;
@@ -185,18 +184,20 @@ div input{
 }
 
 .tarjetaProducto{
-    padding: 15px;
-    display:flex;
-    flex-direction: column; /*Ordena el contenido hacia abajo */
+    display: block;
     background-color: #ffffff;
     width: 280px;
+    padding: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
 }
 
 
 .descripcion {
-    border: 2px solid #727a65;
+   
     padding: 10px;                          
-    margin-top: auto;                       
+    margin-top: 15px;                       
 }
 
 
